@@ -1,0 +1,7 @@
+{
+  "B101": {"source": "S-B101", "activity": "textiles", "label": "Saturday 10:00", "open": true},
+  "B102": {"source": "S-B102", "activity": "cycles", "label": "Saturday 11:00", "open": true},
+  "B103": {"source": "S-B103", "activity": "housewares", "label": "Saturday 13:00", "open": false},
+  "B104": {"source": "S-B104", "activity": "housewares", "label": "Saturday 14:00", "open": true},
+  "B105": {"source": "S-B105", "activity": "textiles", "label": "Saturday 15:00", "open": true}
+}
